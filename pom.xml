@@ -24,6 +24,7 @@
 
     <modules>
         <module>series-01</module>
+        <module>series-02</module>
     </modules>
 
     <dependencyManagement>

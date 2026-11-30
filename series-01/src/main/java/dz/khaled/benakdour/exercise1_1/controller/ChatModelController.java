@@ -1,4 +1,4 @@
-package dz.exercise1_1.controller;
+package dz.khaled.benakdour.exercise1_1.controller;
 
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.messages.SystemMessage;

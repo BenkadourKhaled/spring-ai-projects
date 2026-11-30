@@ -1,4 +1,4 @@
-package dz.exercise1_1;
+package dz.khaled.benakdour.exercise1_1;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
